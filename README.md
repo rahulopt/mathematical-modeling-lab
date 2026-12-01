@@ -19,7 +19,7 @@ A computational research lab exploring mathematical optimization formulations, a
 
 | ID | Experiment | Status |
 |---|---|---|
-| E01 | Hard vs soft constraints | Planned |
+| [E01](experiments/E01-hard-vs-soft-constraints/README.md) | Hard vs soft constraints | Implementation drafted; local validation pending |
 | [E02](experiments/E02-disjunctive-formulations/README.md) | Big-M vs indicator constraints vs convex hull | Protocol drafted; benchmark pending |
 | E03 | Big-M vs convex hull: general disjunctions | Planned |
 | E04 | Tight vs loose Big-M | Planned |
@@ -123,4 +123,4 @@ Every experiment should include a research question, hypothesis, mathematical fo
 
 ## Status
 
-Early development. The first experiment is E02; IDs follow the roadmap rather than execution order. No performance claims have been established yet.
+Early development. E01 is the first experiment being validated; E02 is an existing implementation draft. No performance claims have been established yet.
